@@ -33,6 +33,11 @@ Example: After placing the pretrained model in ```ckpt/```, run:
 python test.py --mode 6 --ckpt_name OmniIR5D.ckpt
 ```
 to test on all the degradation types
+#### All-weather
+Our code is based on Histoformer.
+Our model and training configurations can be found in histormer_arch.py and Allweather_Histoformer.yml, respectively.
+
+
 ## Demo
 
 
